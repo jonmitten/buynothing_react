@@ -1,0 +1,208 @@
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H0","location":"scripts/debug-log.cjs:4","message":"dev script started","data":{"pid":79612},"timestamp":1769813423521}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"vite.config.ts:5","message":"vite config loaded","data":{},"timestamp":1769813423671}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"postcss.config.cjs:1","message":"postcss config loaded","data":{"tailwindVersion":"4.1.18","hasTailwindPlugin":true},"timestamp":1769813423704}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H0","location":"scripts/debug-log.cjs:4","message":"dev script started","data":{"pid":82520},"timestamp":1769813592534}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"vite.config.ts:5","message":"vite config loaded","data":{},"timestamp":1769813592694}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"postcss.config.cjs:1","message":"postcss config loaded","data":{"tailwindVersion":"4.1.18","hasTailwindPlugin":true},"timestamp":1769813592720}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769813599261}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769813599263}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813599281}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813599281}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813599282}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813599282}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769813626480}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769813626480}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813626486}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813626486}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813626486}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813626486}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769813803967}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769813803968}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813803997}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813803997}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813803998}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813803998}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769813805915}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769813805916}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813805921}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813805921}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813805921}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813805921}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769813833186}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769813833186}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813833205}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813833206}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813833206}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813833206}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769813834148}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769813834149}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813834157}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813834157}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769813834158}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769813834158}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814161946}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814161947}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814161960}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814161960}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814161960}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814161961}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814163249}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814163250}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814163255}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814163255}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814163255}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814163255}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814163989}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814163989}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814163995}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814163995}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814163995}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814163995}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814168036}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814168036}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814168056}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814168056}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814168056}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814168057}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814171395}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814171396}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814171403}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814171403}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814171403}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814171403}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814177884}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814177886}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814177905}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814177905}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814177906}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814177906}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814205052}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814205053}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814205082}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814205083}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814205083}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814205084}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814206316}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814206317}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814206339}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814206339}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814206340}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814206340}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814207364}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814207364}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814207383}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814207384}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814207385}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814207385}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814208209}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814208209}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814208229}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814208229}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814208230}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814208230}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814212380}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814212381}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814212400}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814212401}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814212401}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814212402}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814213889}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814213890}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814213907}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814213907}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814213908}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814213908}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814217108}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814217110}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814217129}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814217130}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814217131}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814217131}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H0","location":"scripts/debug-log.cjs:4","message":"dev script started","data":{"pid":95086},"timestamp":1769814470992}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"vite.config.ts:5","message":"vite config loaded","data":{},"timestamp":1769814471163}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"postcss.config.cjs:1","message":"postcss config loaded","data":{"tailwindVersion":"3.4.19","hasTailwindPlugin":true},"timestamp":1769814471201}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"tailwind.config.ts:27","message":"tailwind config loaded","data":{"hasBorderColor":true,"contentCount":3},"timestamp":1769814482845}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814483044}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814483046}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814483067}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814483067}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814483068}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814483068}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814493100}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814493101}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814493132}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814493133}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814493133}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814493134}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814494476}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814494476}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814494496}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814494497}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814494497}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814494498}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814494705}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814494705}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814494722}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814494722}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814494723}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814494723}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814499090}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814499091}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814499131}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814499131}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814499132}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814499132}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814769184}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814769185}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814769215}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814769216}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814769216}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814769217}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814946012}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814946012}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814946013}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814946013}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814946027}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814946027}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814946028}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814946028}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814946032}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814946032}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814946033}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814946033}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769814945846}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769814945848}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814945868}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814945868}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769814945869}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769814945869}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769817084788}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769817084788}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769817084795}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769817084795}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769817084795}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769817084795}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769817084831}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769817084852}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769817084832}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769817084852}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769817084853}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769817084853}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769817084900}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769817084901}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769817084917}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769817084918}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769817084918}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769817084918}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769886960580}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H1","location":"src/main.tsx:10","message":"entry before createRoot","data":{"hasRoot":true},"timestamp":1769886960580}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769886960581}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H2","location":"src/main.tsx:29","message":"render invoked","data":{"rootId":"root"},"timestamp":1769886960581}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769886960596}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769886960597}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769886960598}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769886960598}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769886960602}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769886960602}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H4","location":"buy_nothing_picker.tsx:307","message":"RandomContestantPicker mounted","data":{},"timestamp":1769886960603}
+{"sessionId":"debug-session","runId":"pre-fix","hypothesisId":"H3","location":"src/App.tsx:6","message":"App mounted","data":{},"timestamp":1769886960604}
